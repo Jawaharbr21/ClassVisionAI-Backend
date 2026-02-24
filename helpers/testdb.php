@@ -1,4 +1,4 @@
 <?php
-include "../common/db.php";
+include "../db.php";
 echo "Database connected successfully";
 ?>

@@ -1,7 +1,7 @@
 <?php
 header("Content-Type: application/json");
 
-include "../common/db.php";
+include "../db.php";
 
 /*
 --------------------------------------------------

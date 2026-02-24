@@ -1,0 +1,249 @@
+S No,Course Code,Course Name,Slot,Faculty ID,Faculty Name,Room No,Strength
+1,ACA0315,Farm Machinery and Equipment for Modern Design,Slot A,162114015F,P. Kumaravel,SC 102,4
+2,ACA0420,Tractor and Automotive Engines for articulated vehicle,Slot A,162114008F,M.Yuvaperiyasamy,SC 201,13
+3,ACA0521,Engineering Properties of Agricultural Produce for Agricul,Slot A,162219062F,M Kalaimani,SC 201,3
+4,ACA0905,Soil and Water Conservation Engineering for agriculture,Slot A,SSETSCIE045,Dr. JAGANATHAN V,SC 201,10
+5,BIA0150,Biochemistry in Biotechnology Advances,Slot A,162319008F,P. Vennila Devi,AHS 11E,3
+6,BIA0509,Genetics with Biomedical Applications,Slot A,162319100F,V.Renu,AHS 11E,5
+7,BIA0816,Recombinant DNA Technology for Cloning Vectors,Slot A,SSETSSH295,Dr.K. KALA K,AHS 10D2,21
+8,BIA0903,Molecular Modeling and Drug Designing for Novel Protein,Slot A,162419008F,Raghavi Suresh,AHS 10D2,7
+9,BMA0131,Analog and Digital ICs for Bioengineers,Slot A,SSETSSH304,R.Ramadevi .,AHS 12C1,33
+10,BMA0326,Biomedical Instrumentation for Bioengineers,Slot A,162112011F,Shalupriya M,AHS 12C1,0
+11,BTA0533,Molecular biology for cDNA library creation,Slot A,SSETSSH287,DR SARAVANA KUMAR .,AHS 11C2,40
+12,BTA0717,Bioprocess engineering for beginners,Slot A,SSETSBT031,Dr.Sambit Sarkar,AHS 11A1,18
+13,BTA0824,Plant Biotechnology for Herbal Research,Slot A,162319040F,Ashmitha K,AHS 11E,2
+14,BTA0915,Genetic Engineering for Recombinant Vaccine Production,Slot A,SSETSSH302,DR K SANGEETHA Kothandan,AHS 10B1,23
+15,BTA3505,Bioinspiration technology for Application of Additive Man,Slot A,SSETSSH276,MOHAN CHOKKALINGAM,AHS 11D2,17
+16,CEA0277,Engineering Mechanics for Structural Elements,Slot A,SSETSMECH124,Dr. A .BOVAS HERBERT BEJAXHIN,SC 103,13
+17,CEA1722,Remote Sensing and GIS with Ariel Photogrammentry,Slot A,SSETSCIE044,DR.J.SAMUEL SIMRON,SC 003,4
+18,CSA0252,C Programming for Embedded Systems,Slot A,SSETSCS343,Dr. Sriramakrishnan G V,206,36
+19,CSA0382,Data Structures for Data Organization,Slot A,SSETSCS045,Dr.Uma Priyadarsini P.S,207,28
+20,CSA0426,Operating Systems for Multifunction Collaboration Server,Slot A,SSETSCS232,Dr. Terrance Frederick Fernandez,301,30
+21,CSA0427,Operating Systems for Network Stack Implementation,Slot A,SSETSCS209,DR S RADHIKA .,302,12
+22,CSA0428,Operating Systems for File System Management,Slot A,SSETSCS371,Vidhya S,303,32
+23,CSA0549,Database Management System using DataGrip,Slot A,PHD2021FT006,VIRUSHABADOSS S,SCAD 501,21
+24,CSA0654,Design and Analysis of Algorithms for Connected Compon,Slot A,SSETSCS226,DR PRADEP KUMAR SELVASEKARAN,304,38
+25,CSA0655,Design and Analysis of Algorithm for Asymptotic Notation,Slot A,SSETSCS370,Dr Jerrin Simla A,305,30
+26,CSA0656,Design and Analysis of Algorithms for Asymptotic Notatio,Slot A,SSETSCS214,Dr R DHANALAKSHMI .,306,27
+27,CSA0662,Design and Analysis of Algorithms for Approximation Pro,Slot A,PHD2021FT038,KARPAGAM V,307,21
+28,CSA0730,Computer Networks for Network Analysis,Slot A,SSETSCS046,Parthipan V,311B,25
+29,CSA0882,Python Programming for Data Analytics,Slot A,162111025,naren kumar,313,17
+30,CSA0883,Python Programming for Data Visualization,Slot A,SSETSCS117,Dr. Subramanian E.K,314,35
+31,CSA0884,Python Programming to Analyze Data,Slot A,SSETSCS323,Dr. A. Ganesh Ramachandran,315,14
+32,CSA0885,Python Programming for Data Analysis,Slot A,162319014F,Balamaheswari K,218A,33
+33,CSA0886,Python Programming for Crafting Web Applications,Slot A,162219013,Aravindan M,317,29
+34,CSA0966,Programming in Java with AWS,Slot A,SSETSAI003,DR RAMAMOORTHY MADHAN,318,37
+35,CSA0967,Programming in Java with Cloud Technologies,Slot A,SSETSCS250,DR A SELVAKUMAR,320,29
+36,CSA0968,Programming in Java with Collection Interfaces,Slot A,SSETSCS255,DR.S.Padmakala,418,33
+37,CSA0969,Programming in Java for Enterprise Applications,Slot A,162219089F,Godvin Mani S,420,35
+38,CSA0970,Programming in java for Software Develop,Slot A,162219016,Barath R,423,40
+39,CSA0978,programming in Java for Mobile Application Development,Slot A,SSETSCS341,Jeni Gracia RC,424,28
+40,CSA1158,Object Oriented Analysis and Design for Process Implemen,Slot A,162219004,Vinuja G,109,37
+41,CSA1159,Object Oriented Analysis and Design for Risk Assessment,Slot A,162219001,Aruna S K,110,36
+42,CSA1285,Computer Architecture for Remote Sensing,Slot A,SSETSEC209,Irin Loretta G,SCAD 502,29
+43,CSA1286,Computer Architecture for mobile application,Slot A,162112001F,Sivarama Subramanium G,SCAD 503,29
+44,CSA1287,Computer Architecture Concepts and Applications,Slot A,SSETSCS345,Sathiyamoorthy M,SCAD 504,26
+45,CSA1357,Theory of Computation with Push Down Automata,Slot A,SSETSCS196,K.V.KANIMOZHI,SCAD 505,37
+46,CSA1358,Theory of Computation for Post Correspondence problem,Slot A,SSETSCS257,DR.C.ROHITHBHAT,SCAD 506,35
+47,CSA1359,Theory of Computation with Closure Properties,Slot A,SSETSCS271,Dr. C. Anitha,SCAD 507,15
+48,CSA1360,Theory of Computation for Computational Logic,Slot A,162111011,Latha,SCAD 508,26
+49,CSA1479,Compiler Design for Distributed Quantum Computing,Slot A,SSETSEC179,DR K NATTAR KANNAN,113,31
+50,CSA1480,Compiler Design for Code Generation,Slot A,SSETSCS348,Dr. Selvaraju P,312,
+51,CSA1481,Compiler Design for Code Optimization,Slot A,SSETSCS299,S Sankar,321,32
+52,CSA1482,Compiler Design for Code Optimizer,Slot A,SSETSCS077,Deepa N,401,31
+53,CSA1483,Compiler Design for High-Level Synthesis,Slot A,162219066F,Divya K,115,35
+54,CSA1490,Compiler Design for advance source code optimization tec,Slot A,162111001F,Murali N,322,32
+55,CSA1493,Compiler Design for Optimization of computer architecture,Slot A,SSETSCS303,N Poongavanam,322,12
+56,CSA1586,Cloud Computing and Big Data Analytics for Data Storage,Slot A,SSETSCS236,DR R SUGUMAR,SAIL 206,11
+57,CSA1587,Cloud Computing and Big Data Analytics for PostgreSQL,Slot A,SSETSCS244,DR K ANBAZHAGAN,SAIL 207,28
+58,CSA1588,Cloud Computing and Big Data Analytics in Green Compu,Slot A,SSETSCS246,DR SURENDRAN R,SAIL 306,28
+59,CSA1589,Cloud Computing and Big Data Analytics for IoT Systems,Slot A,SSETSCS130,Dr.Balamanigandan R,SAIL 307,35
+60,CSA1590,Cloud Computing and Big Data Analytics for Virtual Clust,Slot A,SSETSCS265,DR.GNANA SOUNDARI,SAIL 406,34
+61,CSA1663,Data warehousing and Data Mining for Medical Domain S,Slot A,SSETSCS163,Dr.P.V.PRAMILA,415,31
+62,CSA1664,Data warehousing and Data Mining for Classification and C,Slot A,SSETSCS349,Dr.Sarasu R,402,35
+63,CSA1665,Data Warehousing and Data Mining for Blockchain Applic,Slot A,SSETSCS233,DR S S ARUMUGAM,403,37
+64,CSA1666,Data Warehousing and Data Mining for Performance Optim,Slot A,162111015,Lourdu Mahimai Doss P,404,28
+65,CSA1673,Data Warehousing and Data Mining for Business Intelligen,Slot A,PHD2021FT028,SHAKILA M,422B,33
+66,CSA1737,Artificial Intelligence for Human-Robotics Interaction,Slot A,SSETSCS245,DR U ARUL,SAIL 407,33
+67,CSA1738,Artificial Intelligence for Personalized Learning,Slot A,SSETSCS311,Dr. Krishna kumar,SAIL 506,36
+68,CSA1739,Artificial Intelligence for Metropolis Technologies,Slot A,SSETSCS300,A Jaya Mabel Rani,SAIL 507,33
+69,CSA3760,Software Testing with Selenium Tool,Slot A,SSETSCS274,Fahad Iqbal,422A,
+70,CSA4387,Internet Programming for Web Applications,Slot A,SSETSCS322,Dr. Jayasakthi Velmurugan K,405,39
+71,CSA4388,Internet Programming for Gaming,Slot A,SSETSCS334,Dr.Saravanan S K,406,35
+72,CSA4389,Internet Programming for Video Streaming,Slot A,162111020F,Vivek Balaji K,409,33
+73,CSA4394,Internet Programming for New Age Web Developers,Slot A,162219048F,Yuvaraj S,409,11
+74,CSA4723,Deep Learning for Virtual Assistants,Slot A,SSETSCS219,DR N BHARATHA DEVI,410,37
+S No,Course Code,Course Name,Slot,Faculty ID,Faculty Name,Room No,Strength
+75,CSA5149,Cryptography and Network Security for conventional trans,Slot A,SSETSEC149,MARY JOY KINOL A,411,37
+76,CSA5150,Cryptography and Network Security for Banking Sector,Slot A,SSETSEC227,Dr.Selvin Pradeep Kumar,413,36
+77,CSA5151,Cryptography and Network Security using Online Transact,Slot A,SSETSEC185,MALARKODI K,419,34
+78,CSA5152,Cryptography and Network Security for Sniffing,Slot A,SSETSEC195,K. SELVAKUMARASAMY,421,38
+79,CSA5159,Cryptography and Network Security for Data Integrity,Slot A,SSETSCS081,Dr.G.Charlyn Pushpa Latha,510,28
+80,DSA0154,Object Oriented Programming with C++ in Standard Excep,Slot A,162219047F,Sathya J,501,38
+81,DSA0155,Object Oriented Programming with C++ for Information H,Slot A,162111019,KAVIYA K,513,37
+82,DSA0156,Object Oriented Programming with C++ Advanced Design,Slot A,SSETSCS329,Dr.Sivaram M,520,35
+83,DSA0166,Object Oriented Programming with C++ for Encapsulation,Slot A,162219011,Raveena Selvanarayanan,523,27
+84,DSA0313,Natural Language Processing for Text Tagging,Slot A,SSETSCS123,JAISHARMA KRISHNAMOORTHY,518,18
+85,DSA0416,Fundamentals of Data Science Approaches for Risk Manag,Slot A,162219068F,Mangaiyarkarasi K,SAIL 604,30
+86,DSA0512,Query Processing for Data Science with Fuzzy Matching,Slot A,SSETSCS306,Dr.RAJASEKARAN.A,506,34
+87,ECA0104,Semiconductor Devices for Chip Design,Slot A,SSETSEC192,Dr.S.Mahaboob Basha,417,11
+88,ECA0361,Signals and Systems for Audio Signal Processing,Slot A,SSETSEC103,Mr.R.Yuvaraj,217,29
+89,ECA0464,Analog Circuits for Radio Signal Applications,Slot A,SSETSEE052,Dr Anbuselvan N,319,34
+90,ECA0577,Engineering Electromagnetics for Wave Transmission Dev,Slot A,SSETSSH332,Dr VIJAYAKUMAR M,512,12
+91,ECA0669,Integrated Ciruits for Medical Applications,Slot A,SSETSEC169,DR V NAGARAJU .,214,39
+92,ECA0771,Transducers and Sensors for Ultrasonic Sensor Application,Slot A,162112003F,SAJIV G,502,11
+93,ECA0977,Digital Signal processing for Autonomous vehicles,Slot A,SSETSEC170,DR ANANDAN P,213A,34
+94,ECA1040,Microprocessors and Microcontrollers for Data Processing,Slot A,SSETSEC121,DR.A.RAJA,213B,34
+95,ECA1378,Microwave Engineering for High Frequency Applications.,Slot A,SSETSEC073,Raja M,107,36
+96,ECA1474,Embedded Systems for Aerospace Applications,Slot A,SSETSEC181,DR G MANIKANDAN,316,28
+97,ECA1547,Transmission Lines and Waveguides for Digital Signal Tran,Slot A,SSETSEC207,Rajesh A,310A,29
+98,ECA1833,Optoelectronics and Optical Communication for Medical a,Slot A,SSETSEC222,Dr.Suresh S,111,40
+99,ECA3158,Nano electronics for Smart Edge Devices,Slot A,SSETSEC140,Dr.NIRMALA P,202,37
+100,ECA3646,Digital Image Processing for Industrial Applications,Slot A,SSETSBME006,DR S NITHYA SELVAKUMARI,AHS 12B2,33
+101,EEA0117,Basic Electrical & Electronics Engineering for Foundation,Slot A,SSETSEE074,Dr.Mohammad Irshad,205,22
+102,EEA0219,Electric Circuit Analysis for Engineering Design,Slot A,SSETSEE078,SANTHOSHKUMAR T,SC 004,9
+103,EEA1105,Protection and Switch Gear for Electric Applications,Slot A,SSETSEE084,Dr. A Alwinstar,209A,15
+104,EEA1309,Electronic Circuit and Fabrication for Enhanced Design,Slot A,162113003F,Sriabisha R,209A,3
+105,ITA0473,Statistics with R programming for Record Keeping,Slot A,SSETSCS316,A Manimaran,212,36
+106,ITA0476,Statistics with R Programming For Healthcare Application,Slot A,162219022F,MADHUSUNDAR N,511,5
+107,ITA0640,Machine Learning for Transition,Slot A,162319006F,K Sumathy,310B,32
+108,MEA0269,Engineering Workshop with Product Fabrication,Slot A,162319091F,R. Ashok,SC 101,11
+109,MEA1234,Finite Element Analysis for Dynamic Problems,Slot A,162319087F,D Christopher Selvam,SC 012,
+110,MEA1424,Industrial Engineering and Management for Plant Layout O,Slot A,162219086F,Jothi Arunachalam,SC 010,0
+111,MEA1514,Automation in Manufacturing for Engineering,Slot A,162219091F,Muthuselvan B,SC 010,1
+112,MLA0213,Fundamentals of Machine Learning for developing Genera,Slot A,SSETSCS308,Dr. M.Prakash,414,13
+113,UBA0123,Engineering Mathematics -I and its Applications on Engine,Slot A,SSETSSH451,Dr.Amudha B,AHS 10A2,25
+114,UBA0223,Applications of Mathematics in Science and Engineering,Slot A,162319126F,Libin Bright JM,AHS 12A2,1
+115,UBA0425,Discrete Mathematics and its Impact on Data Science,Slot A,SSETSSH358,DR R REVATHI,AHS 10D1,28
+116,UBA0426,Discrete Mathematics and its Applications on Artificial Int,Slot A,SSETSSH290,DR D IRANIAN .,AHS 11B2,21
+117,UBA0637,Applied Mathematics and its Applications in Electrical Eng,Slot A,SSETSSH387,Dr.SHAKILA DEVI GOVINDARAJAN T,AHS 12A2,16
+118,UBA0940,Probability and Statistics for Engineering,Slot A,SSETSSH214,Dr.Sharmila Mary Arul,C4,32
+119,UBA0941,Probability and Statistics for Business Management,Slot A,SSETSSH477,Dr.Kumar T R K,C5,29
+120,UBA0942,Probability and Statistics for Decision Making,Slot A,SSETSSH457,Dr.Diana Grace Thomas,C6,33
+121,UBA1186,Probability and Random Process in Video Processing,Slot A,SSETSSH463,Dr.Constance Angela S,AHS 12C2,11
+122,UBA1187,Probability and Random processes in Engineering applicati,Slot A,SSETSSH522,Dr Maragathasundari S,AHS 12C2,17
+123,UBA2741,Biophysics with NMR,Slot A,SSETSBT008,DR M KANNAN,AHS 11E,17
+124,UBA4894,Engineering Physics and Recent Trends for Modern Technl,Slot A,SSETSSH113,Dr.Thanikaikarasan Sethuramachandran,SC 104,
+125,ACA0118,Crop Production for Farm Produce,Slot B,162219073F,M.Lavanya,SC 201,6
+126,ACA0816,Agricultural Structures and Environmental Control for Fun,Slot B,162219061F,N Devendran,SC 201,5
+127,AEA3730,Automobile Engineering for Sustainable Solutions,Slot B,162419007F,Endymion Grosious,SC 102,
+128,BIA0429,Immunology with Molecular and Biomedical Research,Slot B,162319009F,VINOTHINI J,AHS 10B1,
+129,BIA0611,Genomics and Proteomics for Bioinformatics,Slot B,SSETSBT035,Dr. Sitalakshmi T,AHS 10D2,40
+130,BIA0712,PERL Programming and BIOPERL for Data Analysis,Slot B,162319039F,Swetha Shree R,AHS 10B1,4
+131,BIA1024,Protein Engineering in Pharmaceutical Biotechnology,Slot B,SSETSBT023,Moogambigai S,AHS 10B1,26
+132,BMA0235,Anatomy and Human Physiology for Bioengineers,Slot B,162319023F,ASHWINI V,#N/A,0
+133,BMA0724,Radiological Equipment for Tumor Analysis,Slot B,SSETSBME002,GEETHA R,AHS 11D2,36
+134,BTA0194,Biology and Environmental Science for Engineers for pollu,Slot B,162219009F,Thamarai P,418,
+135,BTA0534,Molecular Biology for Bio-engineers,Slot B,162319138F,Gargi Srivastava,#N/A,
+136,BTA1115,Downstream Processing For Biopharmaceutical Applicatio,Slot B,SSETSSH226,Mr.Arulvel R,AHS 11C2,
+137,BTA1205,Biopharmaceutical Technology for Biotransformation,Slot B,SSETSBT024,Dr V Manikandan,AHS 10D1,26
+138,BTA3506,Bioinspired Technology Design and Process for Bioengine,Slot B,162319139F,Nesteena K N,#N/A,
+139,CEA0656,Fluid Mechanics and Machinery for Flow Measurement,Slot B,SSETSCIE037,Dr.M. DINESH KUMAR,SC 003,21
+140,CEA0815,Soil Mechanics and Foundation Engineering for pile analys,Slot B,162219084F,P P Vilasini,SC 009,1
+141,CEA1603,Construction Engineering and Management with Cost Estim,Slot B,162319003F,ANAND R,CEA0815,3
+142,CEA3422,Soil Mechanics for Agricultural Applications,Slot B,SSETSCIE048,Mr. Sivasubramani P A,SC 008,6
+143,CSA0429,Operating Systems for Virtualization,Slot B,SSETSCS367,Dr Jayalakshmi D,301,38
+144,CSA0430,Operating Systems for Task Synchronization,Slot B,SSETSCS234,DR G MARY VALANTINA,302,28
+145,CSA0431,Operating Systems for Processor Management,Slot B,162111036F,Meganathan E,303,29
+146,CSA0550,Database Management Systems for SQL,Slot B,SSETSCS288,Carmel Mary Belinda M J,304,33
+147,CSA0657,Design and Analysis of Algorithms for Network Security,Slot B,162319148F,Rajagopal K,305,33
+148,CSA0658,Design and Analysis of Algorithms for Machine Learning,Slot B,SSETSCS324,Dr.Senthilvadivu S,306,33
+S No,Course Code,Course Name,Slot,Faculty ID,Faculty Name,Room No,Strength
+149,CSA0659,Design and Analysis of Algorithms for Network Protocols,Slot B,SSETSCS320,Dr.Sangeetha T,307,28
+150,CSA0663,Design and Analysis of Algorithms for Dynamic Problems,Slot B,SSETSCS305,Jothi Sri,317,29
+151,CSA0731,Computer Networks for Remote Data Access,Slot B,SSETSEC191,Dr.M.KALAIYARASI,SCAD 501,17
+152,CSA0888,Python Programming for Natural Language Processing,Slot B,SSETSCS314,Dr. Anbalagan E,313,34
+153,CSA0889,Python Programming for Techies,Slot B,SSETSCS080,Senthil Kumar R,314,35
+154,CSA0890,Python Programming for Research Applications,Slot B,162219031F,Yuvarani R,315,39
+155,CSA0891,Python Programming for Cyber Security,Slot B,162219024,Balaji S,217,35
+156,CSA0971,Programming in Java for BigData Applications,Slot B,SSETSCS240,DR A JEGATHEESAN,318,40
+157,CSA0972,Programming in Java for Linux,Slot B,SSETSCS212,Dr MAHAVEERAKANNAN R .,319,40
+158,CSA0973,Programming in Java for Desktop Applications,Slot B,SSETSCS369,Dr Hemavathi R,415,38
+159,CSA0974,Programming in Java - Industrial Level,Slot B,162219020,Vincent Gnanaraj,417,29
+160,CSA0975,Programming in Java for Cloud Applications,Slot B,162219090F,Chalini G R,423,40
+161,CSA0979,Programming in JAVA for End User Applications,Slot B,SSETSCS342,Sivabalan R,110,37
+162,CSA1160,Object Oriented Analysis and Design for Application Deve,Slot B,162219015,Jayasudha V,111,37
+163,CSA1161,Object Oriented Analysis and Design for mobile applicatio,Slot B,SSETSCS280,S.LOGANAYAGI,113,27
+164,CSA1288,Computer Architecture and Design Techniques,Slot B,SSETSCS352,SARANNIYA S,SCAD 502,36
+165,CSA1289,Computer Architecture and its Memory Organization,Slot B,SSETSEC212,Banu Sundareswari M,SCAD 503,27
+166,CSA1290,Computer Architecture And Overview,Slot B,SSETSCS353,MATHIVANAN P,SCAD 504,20
+167,CSA1361,Theory of Compuation for Greibach Normal Form,Slot B,SSETSCS156,Dr.K.Thinakaran,SCAD 505,17
+168,CSA1362,Theory of Computation with Applications of Automata,Slot B,SSETSCS149,Dr. T.P. ANITHAASHRI T.P,SCAD 505,8
+169,CSA1363,Theory of Computation With Turing Machine,Slot B,SSETSCS267,Dr K.VIJAYA BHASKAR,SCAD 506,25
+170,CSA1364,Theory of Computation with Algorithmic Design,Slot B,162319016F,E Monika,SCAD 506,33
+171,CSA1484,Complier Design for Deep Learning Models,Slot B,SSETSAI005,Dr. G.MICHAEL,312,37
+172,CSA1485,Compiler Design for Memory Hierarchies,Slot B,SSETSCS248,Dr. W. DEVA PRIYA,321,37
+173,CSA1486,Compiler Design for Parallelism,Slot B,SSETSCS237,DR R BHAVANI,322,36
+174,CSA1487,Compiler Design for Code Generator,Slot B,SSETSCS337,Dr.Sairam A,401,35
+175,CSA1489,Compiler Design for Graph Processing Languages,Slot B,SSETSCS256,Dr.M.RAJASEKAR,420,30
+176,CSA1494,Compiler Design for Lexical Analyzer,Slot B,162111012F,Anitha G,206,34
+177,CSA1592,Cloud Computing and Big Data Analytics for Web Service,Slot B,PHD2021FT009,ARUL RAJ A M,SAIL 206,33
+178,CSA1593,Cloud Computing and Big Data Analytics for Newborn Ba,Slot B,SSETSCS183,Mr.K. Logu,SAIL 207,32
+179,CSA1594,Cloud Computing and Big Data Analytics using Data Cent,Slot B,SSETSCS210,DR.J.CHENNI KUMARAN,SAIL 306,28
+180,CSA1595,Cloud Computing and Big Data Analytics for Sensor Devic,Slot B,SSETSCS247,Dr V GOKULA KRISHNAN,SAIL 307,15
+181,CSA1596,Cloud Computing and Big Data Analytics for Web Service,Slot B,SSETSCS338,Dr. Antony Joseph Rajan D,SAIL 307,16
+182,CSA1667,Data warehousing and Data mining for Central Repositorie,Slot B,SSETSCS165,Dr.A.Gayathri,402,36
+183,CSA1668,Data warehousing and Data Mining for Data Analysis,Slot B,162419041F,Akshaya K,115,35
+184,CSA1669,Data Warehousing and Data Mining using Outer Detection,Slot B,SSETSCS259,Dr. P. SUBRAMANIAN P,403,35
+185,CSA1670,Data warehousing and Data Mining for Computer Resourc,Slot B,PHD2021FT022,CALEB S,404,37
+186,CSA1674,Data Warehousing and Data Mining for Search Engines,Slot B,SSETSCS330,Dr.Porkodi V,207,35
+187,CSA1740,Artificial Intelligence for Cognitive Psychology,Slot B,SSETSCS140,Dr.Shri Vindhya A,SAIL 406,37
+188,CSA1741,Artificial Intelligence for Decision Making,Slot B,SSETSCS315,Dr.Anakath A S,SAIL 407,30
+189,CSA1742,Artificial Intelligence for Social Good,Slot B,Ssetscs304,Smitha G L,SAIL 506,38
+190,CSA4390,Internet Programming for Real World App,Slot B,SSETSCS332,Dr.Moorthy A,405,36
+191,CSA4391,Internet programming for vanet,Slot B,SSETSCS382,Dr. M Kathiravan,406,36
+192,CSA4392,Internet Programming for Green Tech,Slot B,162219052F,Venkatraman M,409,40
+193,CSA4393,Internet Programming for Web Browser,Slot B,162219067F,JEEVASHRI B,410,38
+194,CSA5153,Cryptography and Network Security for Digital Signature,Slot B,SSETSEC167,DR D SUNGEETHA .,411,37
+195,CSA5154,Cryptography and Network Security for modern cryptograp,Slot B,SSETSEE064,Dr.S.GOMATHI,413,36
+196,CSA5155,Cryptography and Network Security for Blockchain,Slot B,SSETSCS325,Dr.Murali P,419,39
+197,CSA5156,Cryptography and Network Security for Secure Remote Ac,Slot B,SSETSEC239,Dr. Jayandhi G,421,33
+198,CSA5160,Cryptography and Network Security for Data Security,Slot B,SSETSCS301,Dr. ALMAS BEGUM,218A,25
+199,DSA0157,Object Oriented Programming with C++ for Encapsulation,Slot B,SSETSCS333,Dr.Sarala V,501,33
+200,DSA0158,Object Oriented Programming with C++ for Computer App,Slot B,SSETSCS283,Manikandan T,414,
+201,DSA0159,Object oriented programming with c++ for dynamic bindin,Slot B,SSETSCS359,Dr.Hyils Sharon Magalene A,520,33
+202,DSA0163,Object Oriented Programming with C++ with Operators,Slot B,162219092F,Jayanthi S,523,36
+203,DSA0314,Natural Language Processing for Programming Professiona,Slot B,162219072F,Ezhil Grace A,SAIL 507,9
+204,DSA0612,Data Handling and Visualization for Data Integrity,Slot B,162219069,Saranya,SAIL 604,32
+205,ECA0465,Analog Circuits for Electric Machines,Slot B,SSETSEC100,Dr.Shyamala Bharathi P,320,37
+206,ECA0578,Engineering Electromagnetics for Medical Resonance Imag,Slot B,162112017,Divya Ramesh,422B,15
+207,ECA0670,Integrated Circuits for Chip Design,Slot B,SSETSEC014,Dass P,214,39
+208,ECA0772,Transducers and Sensors for Medical Devices,Slot B,SSETSEC194,DR. Kalimuddin Mondal,205,35
+209,ECA0884,Analog and Digital Communication for Radio Applications,Slot B,SSETSEC145,ANITHA VIJAYALAKSHMI B,213A,21
+210,ECA0978,Digital Signal Processing for Speech Processing,Slot B,162319012F,ACHSAH GLADITH N,213B,34
+211,ECA1270,Antennas and Wave Propagation for Medical Data Transmi,Slot B,SSETSEC161,DR R SARAVANAKUMAR .,Exam cell lab,38
+212,ECA1379,Microwave Engineering for Food Processing Technology,Slot B,SSETSEC197,Dr. Kamatchi S,107,18
+213,ECA1475,Embedded Systems for Industrial Electronics,Slot B,SSETSEC143,RAJMOHAN V,316,28
+214,ECA1548,Transmission Lines And Waveguides for 5G Rollout Appli,Slot B,SSETSEC146,SHEELA D,310A,20
+215,ECA1834,Optoelectronics and Optical Communication for Mobile Co,Slot B,SSETSEC180,Dr.R.Thandaiah Prabu,108,38
+216,ECA3159,Nano Electronics for Medical Applications,Slot B,SSETSEC139,Dr.SURESH KUMAR M,212,36
+217,ECA4782,Principles of Digital System Design for Hardware Descript,Slot B,SSETSEE020,Dr. Puviarasi R,109,14
+218,EEA0577,Control Systems for Device Automation Applications,Slot B,SSETSEC162,Dr N P G BHAVANI .,202,31
+219,EEA0643,Measurement and Instrument for Control Designs,Slot B,SSETSEE085,Dr. Valantina Stephen,Machines Lab,11
+220,EEA0714,Power Electronics for Performance Improvement,Slot B,SSETSEC148,Dr.B.T.GEETHA,310B,7
+221,EEA1004,Transmission and Distribution for Regulated Supply,Slot B,162113005F,Bharathiraja M,311B,4
+222,ENA0144,Renewable Energy Sources for Future Sustenance,Slot B,SSETSEN008,DR J ARAVIND KUMAR,209A,6
+S No,Course Code,Course Name,Slot,Faculty ID,Faculty Name,Room No,Strength
+223,ENA0801,Hydrogen and Fuel Cell for Power Production,Slot B,162319051F,Sowmya R,SC 004,3
+224,ITA0224,Web Technology for Argumentative Research,Slot B,PHD2021FT017,NANDHINI T J,422A,7
+225,ITA0474,Statistics with R Programming for Artificial Intelligence,Slot B,SSETSCS310,Sivagami S,506,30
+226,ITA0521,Computer Vision for Image Segmentation,Slot B,SSETSCS309,Dr. P Manjula sai,518,30
+227,ITA0637,Machine Learning for Predictive Analytics,Slot B,SSETSCS241,DR. J. VELMURUGAN,510,
+228,ITA0641,Machine Learning for Forecasting,Slot B,SSETSCS302,Dr. K Senthil,511,33
+229,MEA0729,Thermal engineering with regenerative cycle,Slot B,162319091F,Ashok R,SC 010,1
+230,MEA1134,Design of Machine Elements for Automotive Industry,Slot B,162114004F,Rajesh kumar.D,SC 012,
+231,MEA1332,Design of transmission systems for brakes,Slot B,162219006F,A Vengatesan,SC 012,
+232,MLA0113,Artificial Intelligence and Expert Systems for Medical App,Slot B,162219075F,Josiah Samuel Raj J,502,2
+233,MLA0211,Fundamentals of Machine Learning for Satellite Communi,Slot B,162319048F,Senthamil Selvi E,502,
+234,UBA0124,Engineering Mathematics -I and it’s Impact on Engineering,Slot B,SSETSSH478,Dr. Leoni Sharmila S,AHS 10A2,8
+235,UBA0427,Discrete Mathematics For Computer Applications,Slot B,SSETSSH520,Dr Balaji R,SCAD 507,17
+236,UBA0428,Discrete mathematics in programming language,Slot B,SSETSSH501,Dr.Manjula L,SCAD 508,26
+237,UBA0638,Applied Mathematics in signal processing,Slot B,SSETSSH491,Dr.Vanaja R,AHS 11A1,29
+238,UBA0741,Applied Statistics For Big Data,Slot B,SSETSSH467,Dr.Ramesh A,AHS 11B2,23
+239,UBA0943,Probability and Statistics for Big Data Analysis,Slot B,SSETSSH344,DR T N M MALINI MAI,AHS 12A2,31
+240,UBA0944,Probability and Statistics to Software Engineering,Slot B,SSETSSH489,Dr. A. Dhanalakshmi,AHS 12C1,31
+241,UBA0945,Probability and Statistics for Data Science,Slot B,SSETSSH476,Dr.Kavitha D,512,29
+242,UBA1188,Probability and Random Processes for Electrical and Electr,Slot B,SSETSSH524,Dr Balapriya R,AHS 12C2,17
+243,UBA1189,Probability and Random Processes for the risk assessments,Slot B,SSETSSH508,Dr.Stella Maragatham R,AHS 12C2,12
+244,UBA1226,Applied Probability for Scientific and Innovation Techniqu,Slot B,SSETSSH355,Dr.K SIVAKUMAR K,AHS 12B2,35
+245,UBA4722,Statistics and Linear Algebra and its Effects on Data Scienc,Slot B,162141033,Sudar mozhi K,AHS 10A2,1

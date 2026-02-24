@@ -1,7 +1,7 @@
 <?php
 header("Content-Type: application/json");
 
-include "../common/db.php";
+include "../db.php";
 
 /*
 --------------------------------------------------
@@ -142,11 +142,11 @@ SAVE AI RESULT
 --------------------------------------------------
 */
 $insertAI = "
-    INSERT INTO ai_results (cctv_media_id, detected_count, result_status)
-    VALUES (?, ?, 'MISMATCH')
+    INSERT INTO ai_results (manual_attendance_id, detected_count, snapshot_path)
+    VALUES (?, ?, ?)
 ";
 $stmt = mysqli_prepare($conn, $insertAI);
-mysqli_stmt_bind_param($stmt, "ii", $cctv_media_id, $detected_count);
+mysqli_stmt_bind_param($stmt, "iis", $manual_attendance_id, $detected_count,$file_path);
 mysqli_stmt_execute($stmt);
 
 /*

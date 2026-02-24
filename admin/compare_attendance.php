@@ -1,7 +1,7 @@
 <?php
 header("Content-Type: application/json");
 
-include "../common/db.php";
+include "../db.php";
 
 /*
 --------------------------------------------------
@@ -24,7 +24,7 @@ GET LATEST FACULTY MANUAL COUNT
 --------------------------------------------------
 */
 $manualQuery = "
-    SELECT student_count, attendance_date
+    SELECT manual_count, attendance_date
     FROM manual_attendance
     WHERE course_code = ?
     ORDER BY created_at DESC
@@ -78,7 +78,7 @@ if (!$aiData) {
 COMPARE LOGIC
 --------------------------------------------------
 */
-$facultyCount = (int)$manualData['student_count'];
+$facultyCount = (int)$manualData['manual_count'];
 $aiCount      = (int)$aiData['detected_count'];
 
 $status = ($facultyCount === $aiCount) ? "MATCH" : "MISMATCH";

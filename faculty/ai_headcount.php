@@ -1,7 +1,7 @@
 <?php
 header("Content-Type: application/json");
 
-require_once("../common/db.php");
+require_once("../db.php");
 require_once("../common/auth_check.php");
 require_once("../common/role_check.php");
 

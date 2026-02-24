@@ -11,7 +11,7 @@ if (session_status() === PHP_SESSION_NONE) {
 /* -------------------------------
    LOAD DEPENDENCIES
 -------------------------------- */
-require_once(__DIR__ . "/../common/db.php");
+require_once(__DIR__ . "/../db.php");
 require_once(__DIR__ . "/../common/auth_check.php");
 require_once(__DIR__ . "/../common/role_check.php");
 
@@ -19,7 +19,7 @@ require_once(__DIR__ . "/../common/role_check.php");
    AUTH & ROLE CHECK
 -------------------------------- */
 checkAuth();
-checkRole("faculty");
+checkRole("FACULTY");
 
 /* -------------------------------
    INPUT VALIDATION
@@ -65,25 +65,64 @@ $courseRow = $courseResult->fetch_assoc();
 $course_id = (int)$courseRow["id"];
 
 /* -------------------------------
-   GET ROOM ID
+   CHECK 2-HOUR COOLDOWN (GLOBAL FOR FACULTY)
 -------------------------------- */
-$roomStmt = $conn->prepare(
-    "SELECT room_id FROM room_camera_mapping WHERE course_id = ? LIMIT 1"
-);
-$roomStmt->bind_param("i", $course_id);
-$roomStmt->execute();
-$roomResult = $roomStmt->get_result();
+// User Requirement: "Faculty attendance entry should follow a 2-hour cooldown. After submitting attendance, the faculty member must wait 2 hours before entering the manual count again.."
+// This implies a gap between ANY attendance submissions, replacing the previous "one course per day" restriction.
 
-if ($roomResult->num_rows === 0) {
+$cooldownStmt = $conn->prepare(
+    "SELECT created_at FROM manual_attendance 
+     WHERE faculty_id = ? 
+     ORDER BY created_at DESC 
+     LIMIT 1"
+);
+$cooldownStmt->bind_param("i", $faculty_id);
+$cooldownStmt->execute();
+$cooldownResult = $cooldownStmt->get_result();
+
+if ($cooldownResult->num_rows > 0) {
+    $lastEntry = $cooldownResult->fetch_assoc();
+    $lastTime = strtotime($lastEntry['created_at']);
+    $currentTime = time();
+    $diff = $currentTime - $lastTime;
+
+    if ($diff < 7200) { // 2 hours = 7200 seconds
+        $remaining = ceil((7200 - $diff) / 60);
+        echo json_encode([
+            "status" => "error",
+            "message" => "Cooldown active: You can entered attendance only once every 2 hours. Please wait $remaining minutes."
+        ]);
+        exit;
+    }
+}
+
+/* -------------------------------
+   GET ROOM ID FROM ACTIVE SESSION
+-------------------------------- */
+// Find the active session for this course at current time
+$sessionStmt = $conn->prepare(
+    "SELECT room_id FROM sessions 
+     WHERE course_id = ? 
+     AND session_date = CURDATE() 
+     AND CURRENT_TIME() BETWEEN start_time AND end_time 
+     LIMIT 1"
+);
+$sessionStmt->bind_param("i", $course_id);
+$sessionStmt->execute();
+$sessionResult = $sessionStmt->get_result();
+
+if ($sessionResult->num_rows === 0) {
+    // Optional: Allow fallback if no session?
+    // User requirement implies strict mapping: "attendance is always recorded against the correct room and schedule"
     echo json_encode([
         "status" => "error",
-        "message" => "Room not mapped for this course"
+        "message" => "No active session found for this course code at this time. Please check the timetable."
     ]);
     exit;
 }
 
-$roomRow = $roomResult->fetch_assoc();
-$room_id = (int)$roomRow["room_id"];
+$sessionRow = $sessionResult->fetch_assoc();
+$room_id = (int)$sessionRow["room_id"];
 
 /* -------------------------------
    INSERT MANUAL ATTENDANCE

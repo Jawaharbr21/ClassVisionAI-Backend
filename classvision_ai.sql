@@ -71,6 +71,7 @@ INSERT INTO `cctv_media` (`id`, `uploaded_by`, `course_code`, `media_type`, `fil
 CREATE TABLE `courses` (
   `id` int(11) NOT NULL,
   `course_code` varchar(20) NOT NULL,
+  `course_name` varchar(100) DEFAULT NULL,
   `coordinator_id` int(11) DEFAULT NULL,
   `created_at` timestamp NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
@@ -84,8 +85,10 @@ CREATE TABLE `courses` (
 CREATE TABLE `manual_attendance` (
   `id` int(11) NOT NULL,
   `faculty_id` int(11) NOT NULL,
+  `course_id` int(11) NOT NULL,
+  `room_id` int(11) NOT NULL,
   `course_code` varchar(20) NOT NULL,
-  `student_count` int(11) NOT NULL,
+  `manual_count` int(11) NOT NULL,
   `attendance_date` date NOT NULL,
   `created_at` timestamp NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
@@ -94,14 +97,14 @@ CREATE TABLE `manual_attendance` (
 -- Dumping data for table `manual_attendance`
 --
 
-INSERT INTO `manual_attendance` (`id`, `faculty_id`, `course_code`, `student_count`, `attendance_date`, `created_at`) VALUES
-(1, 3, 'IT301', 30, '2025-12-20', '2025-12-20 12:27:49'),
-(2, 3, 'IT301', 30, '2025-12-20', '2025-12-20 14:56:31'),
-(3, 3, 'ITA301', 42, '2025-12-20', '2025-12-20 16:14:04'),
-(4, 3, 'ITA301', 42, '2025-12-20', '2025-12-20 16:56:53'),
-(5, 3, 'ITA301', 42, '2026-01-04', '2026-01-04 07:52:08'),
-(6, 3, 'ITA301', 42, '2026-01-04', '2026-01-04 07:59:38'),
-(7, 3, 'ITA301', 42, '2026-01-04', '2026-01-04 08:01:44');
+INSERT INTO `manual_attendance` (`id`, `faculty_id`, `course_id`, `room_id`, `course_code`, `manual_count`, `attendance_date`, `created_at`) VALUES
+(1, 3, 0, 0, 'IT301', 30, '2025-12-20', '2025-12-20 12:27:49'),
+(2, 3, 0, 0, 'IT301', 30, '2025-12-20', '2025-12-20 14:56:31'),
+(3, 3, 0, 0, 'ITA301', 42, '2025-12-20', '2025-12-20 16:14:04'),
+(4, 3, 0, 0, 'ITA301', 42, '2025-12-20', '2025-12-20 16:56:53'),
+(5, 3, 0, 0, 'ITA301', 42, '2026-01-04', '2026-01-04 07:52:08'),
+(6, 3, 0, 0, 'ITA301', 42, '2026-01-04', '2026-01-04 07:59:38'),
+(7, 3, 0, 0, 'ITA301', 42, '2026-01-04', '2026-01-04 08:01:44');
 
 -- --------------------------------------------------------
 
@@ -197,6 +200,11 @@ CREATE TABLE `users` (
   `name` varchar(100) NOT NULL,
   `role` enum('FACULTY','COORDINATOR','ADMIN') NOT NULL,
   `password` varchar(255) NOT NULL,
+  `mobile` varchar(15) DEFAULT NULL,
+  `department` varchar(100) DEFAULT NULL,
+  `institution_name` varchar(150) DEFAULT NULL,
+  `status` varchar(20) DEFAULT 'PENDING',
+  `profile_pic` varchar(255) DEFAULT NULL,
   `created_at` timestamp NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
@@ -248,6 +256,19 @@ ALTER TABLE `manual_attendance`
 ALTER TABLE `notifications`
   ADD PRIMARY KEY (`id`),
   ADD KEY `user_id` (`user_id`);
+
+--
+-- Indexes for table `mismatch_logs`
+--
+ALTER TABLE `mismatch_logs`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `system_settings`
+--
+ALTER TABLE `system_settings`
+  ADD PRIMARY KEY (`id`),
+  ADD UNIQUE KEY `setting_key` (`setting_key`);
 
 --
 -- Indexes for table `reports`
@@ -321,6 +342,18 @@ ALTER TABLE `notifications`
 --
 ALTER TABLE `reports`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+
+--
+-- AUTO_INCREMENT for table `mismatch_logs`
+--
+ALTER TABLE `mismatch_logs`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT for table `system_settings`
+--
+ALTER TABLE `system_settings`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- AUTO_INCREMENT for table `room_camera_mapping`
